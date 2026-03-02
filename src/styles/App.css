@@ -8,6 +8,12 @@ body {
   padding: 0;
 }
 
+.todo-app__list {
+  margin-top: 14px;
+  display: grid;
+  gap: 8px;
+}
+
 .todo-app__input {
   flex: 1;
 }
