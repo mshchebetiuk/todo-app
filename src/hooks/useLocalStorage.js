@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 export function useLocalStorage(key, initialValue) {
     const [value, setValue] = useState(() => {
@@ -9,4 +9,8 @@ export function useLocalStorage(key, initialValue) {
             return initialValue;
         }
     });
+
+    useEffect(() => {
+        localStorage.setItem(key, JSON.stringify(value));
+    }, [key, value]);
 }
