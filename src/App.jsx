@@ -4,6 +4,15 @@ import TodoForm from './components/TodoForm';
 import TodoList from './components/TodoList';
 import Filters from './components/Filters';
 
+const makeTodo = (title) => {
+  return {
+    id: crypto.randomUUID(),
+    title, 
+    completed: false,
+    createdAt: Date.now(),
+  }
+}
+
 export default function App() {
   return (
     <div>
