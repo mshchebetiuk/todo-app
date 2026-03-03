@@ -17,4 +17,6 @@ export function useLocalStorage(key, initialValue) {
             return;
         }
     }, [key, value]);
+
+    return [value, setValue];
 }
