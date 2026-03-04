@@ -18,6 +18,12 @@ export default function App() {
     setTodos(prev => [...prev, makeTodo(title)]);
   }
 
+  const toggleTodo = (id) => {
+    setTodos(prev => 
+      prev.map(todo => (todo.id === id ? { ...todo, completed: !todo.completed} : todo))
+    );
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
