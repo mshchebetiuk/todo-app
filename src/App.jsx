@@ -39,12 +39,12 @@ export default function App() {
     setTodos(prev => prev.filter(todo => !todo.completed));
   }
 
-  const handleFiltered = () => {
+  const handleFiltered = useMemo(() => {
     if (filter === 'active') return todos.filter(todo => !todo.completed);
     if (filter === 'completed') return todos.filter(todo => todo.completed);
     
     return todos;
-  }
+  }, [todos, filter]);
 
   return (
     <div>
