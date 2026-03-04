@@ -46,9 +46,10 @@ export default function App() {
     return todos;
   }, [todos, filter]);
 
-  const leftCount = () => {
-    todos.filter(todo => !todo.completed).length;
-  }
+  const leftCount = useMemo(
+    () => todos.filter(todo => !todo.completed).length,
+    [todos],
+  )
 
   return (
     <div>
