@@ -14,6 +14,10 @@ const makeTodo = (title) => {
 }
 
 export default function App() {
+  const addTodo = (title) => {
+    setTodos(prev => [...prev, makeTodo(title)]);
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
