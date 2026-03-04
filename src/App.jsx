@@ -46,6 +46,10 @@ export default function App() {
     return todos;
   }, [todos, filter]);
 
+  const leftCount = () => {
+    todos.filter(todo => !todo.completed).length;
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
