@@ -28,6 +28,10 @@ export default function App() {
     setTodos(prev => prev.filter(todo => todo.id !== id));
   }
 
+  const editTodo = (id, title) => {
+    setTodos(prev => prev.map(todo => (todo.id === id ? { ...todo, title } : t)));
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
