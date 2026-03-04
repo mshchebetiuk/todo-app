@@ -15,6 +15,7 @@ const makeTodo = (title) => {
 
 export default function App() {
   const [todos, setTodos] = useLocalStorage('todos_v1', []);
+  const [filter, setFilter] = useState('all');
 
   const addTodo = (title) => {
     setTodos(prev => [...prev, makeTodo(title)]);
