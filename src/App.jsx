@@ -24,6 +24,10 @@ export default function App() {
     );
   }
 
+  const deleteTodo = (id) => {
+    setTodos(prev => prev.filter(todo => todo.id !== id));
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
