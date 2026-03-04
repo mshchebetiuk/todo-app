@@ -32,6 +32,10 @@ export default function App() {
     setTodos(prev => prev.map(todo => (todo.id === id ? { ...todo, title } : t)));
   }
 
+  const clearCompleted = () => {
+    setTodos(prev => prev.filter(todo => !todo.completed));
+  }
+
   return (
     <div>
       <h2>Hello World!</h2>
