@@ -1,4 +1,4 @@
-import { useMemo, useState} from 'react';
+import { useMemo, useState } from 'react';
 import { useLocalStorage } from './hooks/useLocalStorage';
 import TodoForm from './components/TodoForm';
 import TodoList from './components/TodoList';
@@ -37,6 +37,10 @@ export default function App() {
 
   const clearCompleted = () => {
     setTodos(prev => prev.filter(todo => !todo.completed));
+  }
+
+  const handleFiltered = () => {
+    if (filter === 'active') return todos.filter(todo => !todo.completed);
   }
 
   return (
