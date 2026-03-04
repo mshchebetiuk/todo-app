@@ -41,6 +41,7 @@ export default function App() {
 
   const handleFiltered = () => {
     if (filter === 'active') return todos.filter(todo => !todo.completed);
+    if (filter === 'completed') return todos.filter(todo => todo.completed);
   }
 
   return (
