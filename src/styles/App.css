@@ -116,3 +116,10 @@ body {
   gap: 8px;
   flex-wrap: wrap;
 }
+
+.todo-app {
+  max-width: 720px; 
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
