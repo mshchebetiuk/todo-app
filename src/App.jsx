@@ -60,6 +60,12 @@ export default function App() {
 
         <div className="todo-app__meta">
           <Filters filter={filter} setFilter={setFilter} />
+
+          <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+            <span style={{ opacity: 0.8 }}>
+              Left: <b>{leftCount}</b>
+            </span>
+          </div>
         </div>
       </div>
     </main>
