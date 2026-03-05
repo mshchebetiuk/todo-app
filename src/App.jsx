@@ -59,7 +59,7 @@ export default function App() {
         <TodoForm onAdd={addTodo} />
 
         <div className="todo-app__meta">
-          
+          <Filters filter={filter} setFilter={setFilter} />
         </div>
       </div>
     </main>
