@@ -55,7 +55,8 @@ export default function App() {
     <main className="todo-app">
       <div className="todo-app__card">
         <h1 className="todo-app__title">Todo App</h1>
-        
+
+        <TodoForm onAdd={addTodo} />
       </div>
     </main>
   )
