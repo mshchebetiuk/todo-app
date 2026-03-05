@@ -130,3 +130,13 @@ body {
   padding: 18px;
   box-shadow: 0 6px 8px rgba(0, 0, 0, 0.08);
 }
+
+.todo-app__meta {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #4b5563;
+  font-size: 14px;
+}
