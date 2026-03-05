@@ -53,7 +53,10 @@ export default function App() {
 
   return (
     <main className="todo-app">
-      
+      <div className="todo-app__card">
+        <h1 className="todo-app__title">Todo App</h1>
+        
+      </div>
     </main>
   )
 }
