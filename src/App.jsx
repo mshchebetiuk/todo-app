@@ -65,6 +65,13 @@ export default function App() {
             <span style={{ opacity: 0.8 }}>
               Left: <b>{leftCount}</b>
             </span>
+
+            <button 
+              type='button'
+              className='todo-app_button--secondary'
+            >
+              Clear completed
+            </button>
           </div>
         </div>
       </div>
