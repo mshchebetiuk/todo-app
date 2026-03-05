@@ -57,6 +57,10 @@ export default function App() {
         <h1 className="todo-app__title">Todo App</h1>
 
         <TodoForm onAdd={addTodo} />
+
+        <div className="todo-app__meta">
+          
+        </div>
       </div>
     </main>
   )
