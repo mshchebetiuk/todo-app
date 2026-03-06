@@ -7,7 +7,7 @@ export default function Filters({ filter, setFilter }) {
 
     return (
         <div className="todo-app__filters" role="tablist" aria-label="Filters">
-            {items.map(item => {
+            {items.map(item => (
                 <button
                     key={item.id}
                     type="button"
@@ -16,7 +16,7 @@ export default function Filters({ filter, setFilter }) {
                 >
                     {item.label}
                 </button>
-            })}
+            ))}
         </div>
     )
 }
