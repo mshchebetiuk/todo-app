@@ -78,7 +78,9 @@ export default function App() {
 
         <TodoList 
           todos={handleFiltered}
-          {...todoHandlers}
+          onToggle={toggleTodo}
+          onDelete={deleteTodo}
+          onEdit={editTodo}
         />
       </div>
     </main>
