@@ -8,6 +8,13 @@ body {
   padding: 0;
 }
 
+input, button, select {
+  font: inherit;
+  border-radius: 4px;
+  border: 1px solid #dddddd;
+  padding: 10px 12px;
+}
+
 .todo-app__list {
   margin-top: 14px;
   display: grid;
