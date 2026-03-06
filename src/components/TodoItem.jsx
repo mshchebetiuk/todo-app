@@ -21,7 +21,7 @@ export default function TodoItem({ todo, onToggle, onDelete, onEdit }) {
     }
 
     return (
-        <div className={'todo-app__item' + (todo.completed ? 'todo-app__item-completed' : '')}>
+        <div className={'todo-app__item' + (todo.completed ? ' todo-app__item-completed' : '')}>
             <input 
                 type="checkbox" 
                 checked={todo.completed}
