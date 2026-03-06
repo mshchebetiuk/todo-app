@@ -75,6 +75,8 @@ export default function App() {
             </button>
           </div>
         </div>
+
+        <TodoList />
       </div>
     </main>
   )
