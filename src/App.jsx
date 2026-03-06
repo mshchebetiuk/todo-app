@@ -32,7 +32,7 @@ export default function App() {
   }
 
   const editTodo = (id, title) => {
-    setTodos(prev => prev.map(todo => (todo.id === id ? { ...todo, title } : t)));
+    setTodos(prev => prev.map(todo => (todo.id === id ? { ...todo, title } : todo)));
   }
 
   const clearCompleted = () => {
