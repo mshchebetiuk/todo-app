@@ -68,7 +68,7 @@ export default function App() {
 
             <button 
               type='button'
-              className='todo-app_button--secondary'
+              className='todo-app__button--secondary'
               onClick={clearCompleted}
             >
               Clear completed
