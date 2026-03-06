@@ -76,7 +76,9 @@ export default function App() {
           </div>
         </div>
 
-        <TodoList />
+        <TodoList 
+          todos={handleFiltered}
+        />
       </div>
     </main>
   )
