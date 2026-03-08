@@ -12,6 +12,7 @@ export default function Filters({ filter, setFilter }) {
                     key={item.id}
                     type="button"
                     className={"todo-app__filter" + (filter === item.id ? "todo-app__filter--active" : '')}
+                    role="tab"
                     onClick={() => setFilter(item.id)}
                 >
                     {item.label}
