@@ -36,7 +36,7 @@ This project was created as a **portfolio project** to practice React fundamenta
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/todo-app.git
+git clone https://github.com/mshchebetiuk/todo-app.git
 ```
 
 Go to the project folder:
