@@ -2,7 +2,7 @@ import TodoItem from './TodoItem';
 
 export default function TodoList({ todos, onToggle, onDelete, onEdit }) {
     if (todos.length === 0) {
-        return <p style={{ marginTop: 12, opacity: 0.7 }}>No tasks yet.</p>
+        return <p style={{ marginTop: '12px', opacity: 0.7, textAlign: 'center' }}>No tasks yet.</p>
     }
 
     return (
