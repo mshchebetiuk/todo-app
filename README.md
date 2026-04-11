@@ -3,6 +3,10 @@
 Simple and responsive **Todo App** built with **React, HTML and CSS**.
 The application allows users to manage tasks: create, complete and filter todos.
 
+## 📸 Screenshots
+
+![Landing](./screenshots/landing.png)
+
 ## Features
 
 * Add new tasks
