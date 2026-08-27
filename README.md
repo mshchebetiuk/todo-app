@@ -1,67 +1,137 @@
 # Todo App
 
-Simple and responsive **Todo App** built with **React, HTML and CSS**.
-The application allows users to manage tasks: create, complete and filter todos.
+> A simple and responsive task management application built with React, focused on practicing React fundamentals, state management, component-based architecture, and modern front-end development.
 
-## 📸 Screenshots
+## 🔗 Live Demo
 
-![Landing](./screenshots/landing.png)
+[View Live Demo](https://todo-app-mshchebetiuk.netlify.app/)
 
-## Features
+## 📸 Preview
 
-* Add new tasks
-* Mark tasks as completed
-* Filter tasks (All / Active / Completed)
-* Clean and accessible UI
-* Responsive layout
+![Desktop Preview](./screenshots/desktop.png)
 
-## Tech Stack
+### 📱 Tablet
 
-* HTML5
-* CSS3
-* React
-* Git / GitHub
+![Tablet Preview](./screenshots/tablet.png)
 
-## Performance
+### 📱 Mobile
 
-This project achieved a **perfect Lighthouse score**:
+![Mobile Preview](./screenshots/mobile.png)
 
-* Performance — 100
-* Accessibility — 100
-* Best Practices — 100
-* SEO — 100
+## ✨ Features
 
-## Purpose
+- Add new tasks
+- Mark tasks as completed
+- Filter tasks by status:
+  - All
+  - Active
+  - Completed
 
-This project was created as a **portfolio project** to practice React fundamentals and modern front-end development workflow.
+- Clean and accessible user interface
+- Responsive layout
+- Task management with React state
+- Interactive UI without page reloads
 
-## Installation
+## 🛠️ Tech Stack
 
-Clone the repository:
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- ESLint
+- Git
+- GitHub
+
+## 📁 Project Structure
+
+```text
+todo-app/
+├── public/
+├── screenshots/
+├── src/
+├── index.html
+├── eslint.config.js
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## ⚡ Lighthouse Performance
+
+The project achieved perfect Lighthouse scores:
+
+- Performance — 100
+- Accessibility — 100
+- Best Practices — 100
+- SEO — 100
+
+## 🚀 Getting Started
+
+### Clone the repository
 
 ```bash
 git clone https://github.com/mshchebetiuk/todo-app.git
 ```
 
-Go to the project folder:
+### Navigate to the project
 
 ```bash
 cd todo-app
 ```
 
-Install dependencies:
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-Run the project:
+### Start the development server
 
 ```bash
-npm start
+npm run dev
 ```
 
-## Author
+## 📜 Available Scripts
 
-Maksym Shchebetyuk
-Computer Science Student | Front-End Developer
+```bash
+npm run dev
+npm run build
+npm run lint
+```
+
+## 🎯 What I Practiced
+
+During this project, I practiced:
+
+- Building user interfaces with React
+- Working with React state
+- Handling user interactions
+- Creating and managing task lists
+- Implementing task filtering
+- Conditional rendering
+- Creating reusable React components
+- Building responsive layouts
+- Improving accessibility
+- Organizing a React project
+- Working with Vite and ESLint
+
+## 🔮 Future Improvements
+
+- Task editing
+- Task persistence with localStorage
+- Drag-and-drop task ordering
+- Additional sorting options
+- Automated tests
+- Improved animations and transitions
+
+## 👨‍💻 Author
+
+**Maksym Shchebetiuk**
+
+- GitHub: https://github.com/mshchebetiuk
+- LinkedIn: https://www.linkedin.com/in/maksym-shchebetiuk-bb53102a0/
+
+## 📄 License
+
+This project is created for educational and portfolio purposes.
